@@ -1,162 +1,169 @@
-<!--
-THE OBSERVATORY — GitHub profile README
-Repository name must exactly match your GitHub username: BadalSinghh
-Replace or remove any project links/details that have changed before publishing.
--->
-
 <div align="center">
 
-<img src="assets/observatory-banner.png" alt="A monochrome eclipse above a field of stars" width="100%" />
+<img src="assets/observatory-orbit.gif" width="100%" alt="Animated monochrome eclipse and orbital paths" />
 
 <br />
-
-<img src="assets/observatory-mark.svg" alt="The Observatory mark" width="76" />
 
 # BADAL SINGH
 
 ### I build things that think. And question how they think.
 
-**AI ENGINEERING&nbsp; · &nbsp;RESEARCH&nbsp; · &nbsp;SYSTEMS**
+`AI ENGINEERING` &nbsp; `MACHINE LEARNING` &nbsp; `RESEARCH` &nbsp; `SYSTEMS`
 
-<sub>GHAZIABAD, INDIA &nbsp; / &nbsp; PERSONAL ENGINEERING ARCHIVE &nbsp; / &nbsp; EST. 2026</sub>
+<sub>THE OBSERVATORY / PERSONAL ENGINEERING ARCHIVE / GHAZIABAD, INDIA</sub>
 
 <br />
 
 <a href="https://github.com/BadalSinghh?tab=repositories">REPOSITORIES</a>
-&nbsp; / &nbsp;
+&nbsp; · &nbsp;
 <a href="https://github.com/BadalSinghh?tab=projects">PROJECTS</a>
-&nbsp; / &nbsp;
-<a href="https://github.com/BadalSinghh">GITHUB</a>
+&nbsp; · &nbsp;
+<a href="https://github.com/BadalSinghh">PROFILE</a>
 
 </div>
 
-<br />
+---
 
-<img src="assets/orbit-divider.svg" alt="" width="100%" />
+## 01 / TRANSMISSION
 
-## 01 — FIELD NOTES
+I'm a computer science student exploring the engineering of intelligent systems — from model development and evaluation to the infrastructure that makes AI useful in practice.
 
-I’m a computer science student focused on building intelligent systems and understanding the engineering behind them.
+I work across machine learning, LLM applications, scientific ML and MLOps. I care about reproducibility, thoughtful experimentation and understanding why a system behaves the way it does.
 
-My work moves across machine learning, LLM applications, evaluation, scientific ML and the infrastructure that makes models useful outside a notebook. I’m interested in systems that are not only capable, but also reliable, measurable and reproducible.
+Outside the terminal: theatre, writing, cinema and direction.
 
-Away from the terminal: theatre, writing, cinema and direction.
-
-<br />
-
-## 02 — SELECTED WORK
-
-A small collection of systems, experiments and research projects.
+## 02 / SELECTED EXPERIMENTS
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/BadalSinghh/OceanEmbed">OCEANEMBED</a></strong><br />
-      <sub>SCIENTIFIC MACHINE LEARNING</sub>
-      <br /><br />
-      A deep-learning framework for reconstructing subsurface ocean temperature from surface satellite observations. Explores Fourier Neural Operators and Vision Transformers.
-      <br /><br />
-      <sub>PYTHON · DEEP LEARNING · FNO · VISION TRANSFORMERS</sub>
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/BadalSinghh/pipelineguardian">PIPELINEGUARDIAN</a></strong><br />
-      <sub>ML RELIABILITY &amp; EVALUATION</sub>
-      <br /><br />
-      Audits machine-learning notebooks for data leakage, reproducibility issues and validation-strategy mismatches, combining static analysis with LLM-assisted reasoning.
-      <br /><br />
-      <sub>PYTHON · FASTAPI · STATIC ANALYSIS · LLMS</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/BadalSinghh/emotion-detection">EMOTION DETECTION</a></strong><br />
-      <sub>MLOPS / END-TO-END ML</sub>
-      <br /><br />
-      An end-to-end machine-learning project used to explore experiment tracking, data versioning, reproducible pipelines and deployment.
-      <br /><br />
-      <sub>PYTHON · SCIKIT-LEARN · DVC · MLFLOW</sub>
-    </td>
-    <td width="50%" valign="top">
-      <strong>MODELLAB</strong><br />
-      <sub>LLM EXPERIMENTATION — IN DEVELOPMENT</sub>
-      <br /><br />
-      An idea for a provider-agnostic AI experimentation workspace to compare models, prompts, latency, token usage and cost through one interface.
-      <br /><br />
-      <sub>LLM APIS · FASTAPI · LANGCHAIN · OBSERVABILITY</sub>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+
+### [OCEANEMBED](https://github.com/BadalSinghh/OceanEmbed)
+
+<sub>SCIENTIFIC MACHINE LEARNING</sub>
+
+Reconstructing subsurface ocean temperature from surface satellite observations using deep learning.
+
+`PYTHON` `FNO` `VISION TRANSFORMERS` `DEEP LEARNING`
+
+</td>
+<td width="50%" valign="top">
+
+### [PIPELINEGUARDIAN](https://github.com/BadalSinghh/pipelineguardian)
+
+<sub>ML RELIABILITY / AI EVALUATION</sub>
+
+Auditing ML notebooks for data leakage, reproducibility bugs and validation-strategy mismatches using static analysis and LLM reasoning.
+
+`PYTHON` `FASTAPI` `STATIC ANALYSIS` `LLMS`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [EMOTION DETECTION](https://github.com/BadalSinghh/emotion-detection)
+
+<sub>MLOPS / END-TO-END ML</sub>
+
+An end-to-end ML project exploring data versioning, experiment tracking, reproducible pipelines and deployment.
+
+`PYTHON` `SCIKIT-LEARN` `DVC` `MLFLOW`
+
+</td>
+<td width="50%" valign="top">
+
+### MODELLAB
+
+<sub>LLM EXPERIMENTATION / CONCEPT</sub>
+
+A planned workspace for comparing model providers, prompts, latency, token usage and cost through a unified interface.
+
+`LLM APIS` `FASTAPI` `OBSERVABILITY`
+
+</td>
+</tr>
 </table>
 
-<sub>Project descriptions are concise summaries. Open each repository for implementation details, status and documentation.</sub>
+## 03 / TECHNICAL CONSTELLATION
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-171717?style=flat-square&logo=python&logoColor=E6E6E6)
+![C++](https://img.shields.io/badge/C%2B%2B-171717?style=flat-square&logo=cplusplus&logoColor=E6E6E6)
+![SQL](https://img.shields.io/badge/SQL-171717?style=flat-square&logo=postgresql&logoColor=E6E6E6)
+![JavaScript](https://img.shields.io/badge/JavaScript-171717?style=flat-square&logo=javascript&logoColor=E6E6E6)
+
+**Machine learning & deep learning**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-171717?style=flat-square&logo=pytorch&logoColor=E6E6E6)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-171717?style=flat-square&logo=scikitlearn&logoColor=E6E6E6)
+![NumPy](https://img.shields.io/badge/NumPy-171717?style=flat-square&logo=numpy&logoColor=E6E6E6)
+![Pandas](https://img.shields.io/badge/Pandas-171717?style=flat-square&logo=pandas&logoColor=E6E6E6)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-171717?style=flat-square&logo=huggingface&logoColor=E6E6E6)
+
+**LLM engineering & backend**
+
+![LangChain](https://img.shields.io/badge/LangChain-171717?style=flat-square&logo=langchain&logoColor=E6E6E6)
+![FastAPI](https://img.shields.io/badge/FastAPI-171717?style=flat-square&logo=fastapi&logoColor=E6E6E6)
+![Streamlit](https://img.shields.io/badge/Streamlit-171717?style=flat-square&logo=streamlit&logoColor=E6E6E6)
+
+**MLOps & infrastructure**
+
+![DVC](https://img.shields.io/badge/DVC-171717?style=flat-square&logo=dvc&logoColor=E6E6E6)
+![MLflow](https://img.shields.io/badge/MLflow-171717?style=flat-square&logo=mlflow&logoColor=E6E6E6)
+![Docker](https://img.shields.io/badge/Docker-171717?style=flat-square&logo=docker&logoColor=E6E6E6)
+![AWS](https://img.shields.io/badge/AWS-171717?style=flat-square&logo=amazonaws&logoColor=E6E6E6)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-171717?style=flat-square&logo=githubactions&logoColor=E6E6E6)
+
+## 04 / CURRENT ORBITS
+
+- **AI evaluation & reliability** — measuring whether model outputs and AI workflows can be trusted.
+- **AI security** — exploring robustness, failure modes and trust boundaries.
+- **Agentic systems** — tool use, orchestration, memory and multi-step reasoning.
+- **Scientific ML** — neural operators and deep learning for scientific problems.
+
+## 05 / RESEARCH DESK
+
+Research interests: methodological auditing of ML notebooks, LLM-assisted evaluation, reproducible experimentation and deep-learning approaches to scientific reconstruction.
+
+I prefer research that connects a clear question to a defensible method, measurable results and reproducible artifacts.
+
+## 06 / GITHUB ACTIVITY
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=BadalSinghh&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=E8E8E8&text_color=A8A8A8&icon_color=B8B8B8&rank_icon=github" alt="GitHub profile statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BadalSinghh&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=E8E8E8&text_color=A8A8A8" alt="Most used languages" />
 
 <br />
 
-## 03 — THE TOOLKIT
+<img width="70%" src="https://streak-stats.demolab.com?user=BadalSinghh&hide_border=true&background=0D0D0D&ring=B8B8B8&fire=E0E0E0&currStreakLabel=E8E8E8&sideLabels=A8A8A8&currStreakNum=E8E8E8&sideNums=E8E8E8&dates=777777" alt="GitHub contribution streak" />
 
-<table>
-  <tr>
-    <td valign="top" width="25%"><sub>LANGUAGES</sub></td>
-    <td>Python · C++ · SQL · JavaScript</td>
-  </tr>
-  <tr>
-    <td valign="top"><sub>ML / DL</sub></td>
-    <td>PyTorch · Scikit-learn · NumPy · Pandas · Hugging Face</td>
-  </tr>
-  <tr>
-    <td valign="top"><sub>LLM ENGINEERING</sub></td>
-    <td>Transformers · LangChain · LangGraph · RAG · FastAPI</td>
-  </tr>
-  <tr>
-    <td valign="top"><sub>MLOPS / CLOUD</sub></td>
-    <td>DVC · MLflow · Docker · GitHub Actions · AWS</td>
-  </tr>
-  <tr>
-    <td valign="top"><sub>BUILDING WITH</sub></td>
-    <td>Git · Linux · Streamlit · Flask</td>
-  </tr>
-</table>
+</div>
 
-<br />
+## 07 / CONTRIBUTION SIGNAL
 
-## 04 — CURRENT OBSERVATIONS
+<div align="center">
 
-Things I’m actively exploring:
+<img src="https://raw.githubusercontent.com/BadalSinghh/BadalSinghh/output/github-contribution-grid-snake.svg" alt="Contribution graph animation" width="100%" />
 
-- **AI evaluation &amp; reliability** — how do we measure whether an AI system is actually dependable?
-- **AI security** — understanding failure modes, robustness and trust boundaries in AI systems.
-- **Agentic systems** — designing workflows where tools, memory and reasoning work together.
-- **Scientific ML** — applying neural operators and representation learning to scientific problems.
+</div>
 
-<br />
-
-## 05 — RESEARCH LOG
-
-I’m interested in research that connects a clear problem statement to reproducible experiments and measurable results.
-
-Current research directions include notebook-level methodological auditing and deep-learning approaches to subsurface ocean-temperature reconstruction.
-
-For research details, methods and results, see the corresponding project repositories.
-
-<br />
-
-## 06 — BEYOND THE TERMINAL
+## 08 / BEYOND THE TERMINAL
 
 Technology is one way of studying the world. Stories are another.
 
-I write and direct theatre, and I’m drawn to cinema, atmosphere, character and the details that make an idea stay with someone. That creative practice influences how I think about communication, design and building things.
+I write and direct theatre, and I'm drawn to cinema, atmosphere, character and the details that make an idea stay with someone. That creative practice shapes how I think about communication, design and building things.
 
-<br />
-
-<img src="assets/orbit-divider.svg" alt="" width="100%" />
+---
 
 <div align="center">
 
 <sub>KEEP LOOKING CLOSER.</sub>
 
-<br /><br />
+<br />
 
-<a href="https://github.com/BadalSinghh">BADAL SINGH</a>
-&nbsp; · &nbsp;
-<sub>THE OBSERVATORY / 2026</sub>
+**BADAL SINGH** &nbsp; / &nbsp; THE OBSERVATORY &nbsp; / &nbsp; 2026
 
 </div>

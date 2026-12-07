@@ -1,60 +1,47 @@
-# The Observatory — setup
+# THE OBSERVATORY — installation and animation notes
 
-## 1. Create the profile repository
+## Repository setup
 
-Create a **public** repository named exactly:
+1. Create a **public** repository named exactly `BadalSinghh`.
+2. Extract this package.
+3. Copy the *contents* of the extracted folder into the root of the cloned repository. Do not copy the outer folder itself.
+4. Keep `assets/` and `.github/` as directories at the repository root.
+5. Commit and push:
 
-`BadalSinghh`
+```powershell
+git add .
+git commit -m "Create The Observatory profile"
+git push origin main
+```
 
-The repository name must match your GitHub username. Initialize it with a README only if you plan to replace that README with the one in this package.
+## Included visual assets
 
-## 2. Add the files
+- `assets/observatory-banner.png` — original monochrome eclipse artwork.
+- `assets/observatory-orbit.gif` — custom looping orbital animation derived from the artwork.
+- `assets/observatory-mark.svg` — orbital insignia.
+- `assets/orbit-divider.svg` — orbital divider.
 
-Copy the contents of this package into the root of that repository:
+The README uses the animated GIF as its hero. GitHub profile READMEs support embedded images and GIFs, but do not support arbitrary page CSS or JavaScript. The animation is therefore baked into the GIF rather than relying on browser scripts.
 
-- `README.md`
-- `assets/observatory-banner.png`
-- `assets/observatory-mark.svg`
-- `assets/orbit-divider.svg`
-- `.github/workflows/snake.yml` (optional)
+## Optional contribution snake
 
-Keep the directory names unchanged because the README uses relative asset paths.
+The workflow at `.github/workflows/snake.yml` generates the contribution snake and publishes it to the `output` branch.
 
-## 3. Check repository links
-
-The README currently points to:
-
-- `BadalSinghh/OceanEmbed`
-- `BadalSinghh/pipelineguardian`
-- `BadalSinghh/emotion-detection`
-
-Confirm each repository slug is still correct and public. If a project uses a different repository name, edit its link in `README.md`.
-
-ModelLab is described as an idea in development and intentionally has no repository link.
-
-## 4. Enable the contribution snake (optional)
-
-The included workflow generates the snake SVG and publishes it to a branch named `output`.
-
-1. Push `.github/workflows/snake.yml` to the profile repository's default branch.
+1. Push the workflow to the default branch.
 2. Open **Settings → Actions → General**.
-3. Under Workflow permissions, allow **Read and write permissions**.
-4. Open **Actions → Generate contribution snake → Run workflow**.
-5. After it succeeds, add this snippet to the README where you want the animation:
+3. Under Workflow permissions, select **Read and write permissions**.
+4. Run **Actions → Generate contribution snake → Run workflow** once.
+5. When the `output` branch has been created, the contribution snake image in the README should load.
 
-   ```html
-   <picture>
-     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BadalSinghh/BadalSinghh/output/github-contribution-grid-snake-dark.svg" />
-     <img alt="GitHub contribution graph snake animation" src="https://raw.githubusercontent.com/BadalSinghh/BadalSinghh/output/github-contribution-grid-snake.svg" />
-   </picture>
-   ```
+If the workflow cannot push, check Actions permissions and rerun it.
 
-The workflow runs daily after that. If GitHub blocks the workflow from pushing, check the repository's Actions permissions and rerun it.
+## Third-party stats widgets
 
-## 5. Preview before publishing
+The README uses public image endpoints for GitHub stats, language distribution and streaks. These services can occasionally be rate-limited or unavailable. If one stops loading, remove that image or replace its endpoint; the rest of the profile will continue to work.
 
-GitHub README rendering is not identical to a normal website. Check the profile page after pushing and adjust spacing if needed. GitHub strips some HTML/CSS, so this design intentionally uses supported Markdown, basic HTML, tables and repository-relative images.
+## Before publishing
 
-## 6. Personalize
-
-Before publishing, verify the project summaries and technology lists. Remove anything you no longer use. Add only contact links you want public.
+- Confirm the OceanEmbed, pipelineguardian and emotion-detection repository URLs are correct and public.
+- Remove any technologies you do not currently use.
+- Pin your strongest repositories manually on your GitHub profile.
+- Review your profile in both dark and light mode. The Observatory artwork is intentionally monochrome and designed primarily for dark mode.
