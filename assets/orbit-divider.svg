@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 38" role="img" aria-label="Orbital divider">
+  <path d="M0 19H1200" stroke="#555" stroke-width="1" opacity=".65"/>
+  <path d="M520 19C560 -2 640 -2 680 19C640 40 560 40 520 19Z" fill="none" stroke="#777" stroke-width=".8"/>
+  <circle cx="600" cy="19" r="5" fill="#ddd"/>
+  <circle cx="600" cy="19" r="11" fill="none" stroke="#777" stroke-width=".8"/>
+  <circle cx="520" cy="19" r="2" fill="#999"/>
+  <circle cx="680" cy="19" r="2" fill="#999"/>
+  <path d="M594 19H606M600 13V25" stroke="#111" stroke-width=".8"/>
+</svg>

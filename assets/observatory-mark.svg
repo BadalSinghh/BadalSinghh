@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Observatory symbol">
+  <circle cx="50" cy="50" r="42" fill="none" stroke="#777" stroke-width="0.8"/>
+  <circle cx="50" cy="50" r="27" fill="none" stroke="#555" stroke-width="0.8" stroke-dasharray="1.5 3"/>
+  <path d="M8 50H92M50 8V92" stroke="#444" stroke-width="0.6"/>
+  <circle cx="50" cy="50" r="15" fill="#eee"/>
+  <circle cx="50" cy="50" r="10" fill="#090909"/>
+  <path d="M50 3V18M50 82V97M3 50H18M82 50H97" stroke="#aaa" stroke-width="1.2"/>
+  <circle cx="50" cy="50" r="2" fill="#fff"/>
+</svg>
