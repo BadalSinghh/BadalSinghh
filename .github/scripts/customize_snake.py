@@ -38,13 +38,33 @@ def extract_active_steps(s0_entries: list[tuple[list[float], str]]) -> tuple[str
     return start_tf, active_steps
 
 
+def extract_keyframes_block(style_text: str, name: str) -> str | None:
+    """Extract the inner body of `@keyframes <name>{...}` using brace matching."""
+    marker = f"@keyframes {name}{{"
+    start = style_text.find(marker)
+    if start == -1:
+        return None
+    idx = start + len(marker)
+    depth = 1
+    while idx < len(style_text) and depth > 0:
+        ch = style_text[idx]
+        if ch == "{":
+            depth += 1
+        elif ch == "}":
+            depth -= 1
+        idx += 1
+    if depth != 0:
+        return None
+    return style_text[start + len(marker) : idx - 1]
+
+
 def detect_step_delta(style_text: str, orig_ms: int) -> float:
     """Detect single-step percentage delta between s0 and s1."""
-    m0 = re.search(r"@keyframes s0\{([^}]+(?:\}[^}]+)*?)\}\.s\.s0", style_text)
-    m1 = re.search(r"@keyframes s1\{([^}]+(?:\}[^}]+)*?)\}\.s\.s1", style_text)
-    if m0 and m1:
-        k0 = parse_s0_keyframes(m0.group(1))
-        k1 = parse_s0_keyframes(m1.group(1))
+    s0_body = extract_keyframes_block(style_text, "s0")
+    s1_body = extract_keyframes_block(style_text, "s1")
+    if s0_body and s1_body:
+        k0 = parse_s0_keyframes(s0_body)
+        k1 = parse_s0_keyframes(s1_body)
         if len(k0) >= 2 and len(k1) >= 3:
             delta = k1[2][0][0] - k0[1][0][0]
             if 0.05 < delta < 5.0:
@@ -150,10 +170,10 @@ def customize_snake_svg(svg_text: str) -> str:
     orig_ms = int(dur_match.group(1))
     new_ms = max(MIN_DURATION_MS, round(orig_ms * SPEED_MULTIPLIER))
 
-    s0_match = re.search(r"@keyframes s0\{((?:[^{}]|\{[^{}]*\})*)\}", style_text)
-    if not s0_match:
+    s0_body = extract_keyframes_block(style_text, "s0")
+    if not s0_body:
         raise ValueError("Could not locate @keyframes s0 in SVG")
-    s0_entries = parse_s0_keyframes(s0_match.group(1))
+    s0_entries = parse_s0_keyframes(s0_body)
     start_tf, active_steps = extract_active_steps(s0_entries)
 
     dt = detect_step_delta(style_text, orig_ms)
