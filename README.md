@@ -10,8 +10,6 @@
 
 `AI ENGINEERING` &nbsp; `MACHINE LEARNING` &nbsp; `RESEARCH` &nbsp; `SYSTEMS`
 
-<sub>THE OBSERVATORY / PERSONAL ENGINEERING ARCHIVE / GHAZIABAD, INDIA</sub>
-
 <br />
 
 <a href="https://github.com/BadalSinghh?tab=repositories">REPOSITORIES</a>
@@ -157,7 +155,5 @@ I write and direct theatre, and I'm drawn to cinema, atmosphere, character and t
 <sub>KEEP LOOKING CLOSER.</sub>
 
 <br />
-
-**BADAL SINGH** &nbsp; / &nbsp; THE OBSERVATORY &nbsp; / &nbsp; 2026
 
 </div>
