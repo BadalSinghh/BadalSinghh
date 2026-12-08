@@ -4,6 +4,12 @@ on:
   schedule:
     - cron: "17 0 * * *"
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/snake.yml"
+      - ".github/scripts/customize_snake.py"
 
 permissions:
   contents: write
@@ -12,13 +18,18 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
       - name: Generate contribution graph
         uses: Platane/snk@v3
         with:
           github_user_name: BadalSinghh
           outputs: |
-            dist/github-contribution-grid-snake.svg?palette=github-dark
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark#gh-dark-mode-only
+            dist/github-contribution-grid-snake.svg
+
+      - name: Customize Observatory serpent
+        run: python3 .github/scripts/customize_snake.py dist/github-contribution-grid-snake.svg
 
       - name: Publish generated SVG
         uses: crazy-max/ghaction-github-pages@v4

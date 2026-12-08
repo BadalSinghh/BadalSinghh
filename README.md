@@ -22,7 +22,7 @@
 
 </div>
 
----
+<img src="assets/orbit-divider.svg" width="100%" alt="" />
 
 ## 01 / TRANSMISSION
 
@@ -60,7 +60,7 @@ Auditing ML notebooks for data leakage, reproducibility bugs and validation-stra
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
 ### [EMOTION DETECTION](https://github.com/BadalSinghh/emotion-detection)
 
@@ -69,17 +69,6 @@ Auditing ML notebooks for data leakage, reproducibility bugs and validation-stra
 An end-to-end ML project exploring data versioning, experiment tracking, reproducible pipelines and deployment.
 
 `PYTHON` `SCIKIT-LEARN` `DVC` `MLFLOW`
-
-</td>
-<td width="50%" valign="top">
-
-### MODELLAB
-
-<sub>LLM EXPERIMENTATION / CONCEPT</sub>
-
-A planned workspace for comparing model providers, prompts, latency, token usage and cost through a unified interface.
-
-`LLM APIS` `FASTAPI` `OBSERVABILITY`
 
 </td>
 </tr>
@@ -113,7 +102,7 @@ A planned workspace for comparing model providers, prompts, latency, token usage
 ![DVC](https://img.shields.io/badge/DVC-171717?style=flat-square&logo=dvc&logoColor=E6E6E6)
 ![MLflow](https://img.shields.io/badge/MLflow-171717?style=flat-square&logo=mlflow&logoColor=E6E6E6)
 ![Docker](https://img.shields.io/badge/Docker-171717?style=flat-square&logo=docker&logoColor=E6E6E6)
-![AWS](https://img.shields.io/badge/AWS-171717?style=flat-square&logo=amazonaws&logoColor=E6E6E6)
+![AWS](https://img.shields.io/badge/AWS-171717?style=flat-square)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-171717?style=flat-square&logo=githubactions&logoColor=E6E6E6)
 
 ## 04 / CURRENT ORBITS
@@ -133,8 +122,9 @@ I prefer research that connects a clear question to a defensible method, measura
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=BadalSinghh&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=E8E8E8&text_color=A8A8A8&icon_color=B8B8B8&rank_icon=github" alt="GitHub profile statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BadalSinghh&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=E8E8E8&text_color=A8A8A8" alt="Most used languages" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=BadalSinghh&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=E8E8E8&text_color=A8A8A8&icon_color=B8B8B8&rank_icon=github" alt="GitHub profile statistics" />
+&nbsp;
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=BadalSinghh&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=E8E8E8&text_color=A8A8A8" alt="Most used languages" />
 
 <br />
 
@@ -156,9 +146,13 @@ Technology is one way of studying the world. Stories are another.
 
 I write and direct theatre, and I'm drawn to cinema, atmosphere, character and the details that make an idea stay with someone. That creative practice shapes how I think about communication, design and building things.
 
----
+<img src="assets/orbit-divider.svg" width="100%" alt="" />
 
 <div align="center">
+
+<img src="assets/observatory-mark.svg" width="36" alt="The Observatory mark" />
+
+<br />
 
 <sub>KEEP LOOKING CLOSER.</sub>
 
